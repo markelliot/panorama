@@ -21,7 +21,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@blueprintjs/core@npm:^6.0.0, @blueprintjs/core@npm:^6.23.3":
+"@blueprintjs/core@npm:^6.0.0, @blueprintjs/core@npm:^6.24.0":
   version: 6.24.0
   resolution: "@blueprintjs/core@npm:6.24.0"
   dependencies:
@@ -49,12 +49,12 @@ __metadata:
   linkType: hard
 
 "@blueprintjs/datetime@npm:^6.0.0":
-  version: 6.3.5
-  resolution: "@blueprintjs/datetime@npm:6.3.5"
+  version: 6.3.6
+  resolution: "@blueprintjs/datetime@npm:6.3.6"
   dependencies:
-    "@blueprintjs/core": "npm:^6.23.3"
+    "@blueprintjs/core": "npm:^6.24.0"
     "@blueprintjs/icons": "npm:^6.17.0"
-    "@blueprintjs/select": "npm:^6.4.5"
+    "@blueprintjs/select": "npm:^6.4.6"
     classnames: "npm:^2.3.1"
     date-fns: "npm:^2.28.0"
     date-fns-tz: "npm:^2.0.0"
@@ -68,7 +68,7 @@ __metadata:
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10/df3b47f8e4477a424b9a534e06dc842197ef225319f8721b98db2fad1db355a6ebeb25c86e1072bb0f9544744132f9b9ce84933cdbcfd508f3420f4ce7e666c8
+  checksum: 10/f6c89febdda1f2fbf52e09ddd4dc836cf28b4896b7c15f1644edd29b7d50d61405f281022c21d56f05abcf2505aae3498c4b35821c2eee14d99208fabe433750
   languageName: node
   linkType: hard
 
@@ -90,12 +90,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@blueprintjs/select@npm:^6.4.5":
-  version: 6.4.5
-  resolution: "@blueprintjs/select@npm:6.4.5"
+"@blueprintjs/select@npm:^6.4.6":
+  version: 6.4.6
+  resolution: "@blueprintjs/select@npm:6.4.6"
   dependencies:
     "@blueprintjs/colors": "npm:^5.1.16"
-    "@blueprintjs/core": "npm:^6.23.3"
+    "@blueprintjs/core": "npm:^6.24.0"
     "@blueprintjs/icons": "npm:^6.17.0"
     classnames: "npm:^2.3.1"
     tslib: "npm:~2.6.2"
@@ -106,7 +106,7 @@ __metadata:
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10/db186ea8053bd03549e00bdc599a401b83d4ddb1fbb91fdd05a564bb367850e24a0113d81f08e92844dc8f7baea72527a46a0c4b24be5d483489c61c33e98cab
+  checksum: 10/7cab07bed2777fadb125a1ddf726e8dccc4561171355e70cbf3078df8dbc21fe9974bf656298004f8051a228d5eff5dfc74e50fd8a3b6787a954fadaa0d021c5
   languageName: node
   linkType: hard
 
