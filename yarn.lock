@@ -1479,9 +1479,9 @@ __metadata:
   linkType: hard
 
 "@types/plotly.js@npm:^3.0.0":
-  version: 3.0.15
-  resolution: "@types/plotly.js@npm:3.0.15"
-  checksum: 10/dc1e8c6a051c211087eb79317ec0819b0837f54ffdd0d01bea98da93bd6e39c212d9fd9192190630bae31ee9b16c65495448352312b94385ea8c222cf072edd1
+  version: 3.0.16
+  resolution: "@types/plotly.js@npm:3.0.16"
+  checksum: 10/ccb9f7edf11a6a52423219f21337764808b4d5592931bae25d6a4dd929503b5b164211bcf2d1afef6e5ea339863f7b4fdde245d189dc0a8804879ec67e73617e
   languageName: node
   linkType: hard
 
