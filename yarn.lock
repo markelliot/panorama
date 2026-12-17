@@ -7405,8 +7405,8 @@ __metadata:
   linkType: hard
 
 "webpack-dev-server@npm:^6.0.0":
-  version: 6.3.0
-  resolution: "webpack-dev-server@npm:6.3.0"
+  version: 6.4.0
+  resolution: "webpack-dev-server@npm:6.4.0"
   dependencies:
     "@types/connect-history-api-fallback": "npm:^1.5.4"
     "@types/express": "npm:^5.0.6"
@@ -7437,7 +7437,7 @@ __metadata:
       optional: true
   bin:
     webpack-dev-server: bin/webpack-dev-server.js
-  checksum: 10/3994631f8dc8db1c00e2b33a5e3f6988f5cdadefc82d5cc093dae0cd92c61be26dca7e8ead0ac934a97416b73fa7fb96111b87e29c60c5ca30b9e285cc661b76
+  checksum: 10/8909da72a1b47e63e9905e0e1fa15f380ea0899088e468ef2fdbcb3b8c216ac6d896c1d17f4ce5653bf617248aadb3ad25ddf2ef4f9eaafd6e7ec677431a28e7
   languageName: node
   linkType: hard
 
