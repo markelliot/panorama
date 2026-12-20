@@ -21,7 +21,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@blueprintjs/core@npm:^6.0.0, @blueprintjs/core@npm:^6.25.0":
+"@blueprintjs/core@npm:^6.0.0":
   version: 6.25.0
   resolution: "@blueprintjs/core@npm:6.25.0"
   dependencies:
@@ -48,13 +48,40 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@blueprintjs/datetime@npm:^6.0.0":
-  version: 6.3.7
-  resolution: "@blueprintjs/datetime@npm:6.3.7"
+"@blueprintjs/core@npm:^6.25.1":
+  version: 6.25.1
+  resolution: "@blueprintjs/core@npm:6.25.1"
   dependencies:
-    "@blueprintjs/core": "npm:^6.25.0"
+    "@blueprintjs/colors": "npm:^5.1.16"
     "@blueprintjs/icons": "npm:^6.17.0"
-    "@blueprintjs/select": "npm:^6.4.7"
+    "@floating-ui/react": "npm:^0.27.13"
+    "@popperjs/core": "npm:^2.11.8"
+    classnames: "npm:^2.3.1"
+    normalize.css: "npm:^8.0.1"
+    react-popper: "npm:^2.3.0"
+    react-transition-group: "npm:^4.4.5"
+    tslib: "npm:~2.6.2"
+  peerDependencies:
+    "@types/react": 18 || 19
+    react: 18 || 19
+    react-dom: 18 || 19
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+  bin:
+    upgrade-blueprint-2.0.0-rename: scripts/upgrade-blueprint-2.0.0-rename.sh
+    upgrade-blueprint-3.0.0-rename: scripts/upgrade-blueprint-3.0.0-rename.sh
+  checksum: 10/33f179888c581d909214bb30d618a52490a78afdfcad7e7ae10aa216f819c1b66ffd658352f38c9dc32ae5bb72832996be5b3acc2a774c23df3754a58060ec3f
+  languageName: node
+  linkType: hard
+
+"@blueprintjs/datetime@npm:^6.0.0":
+  version: 6.3.8
+  resolution: "@blueprintjs/datetime@npm:6.3.8"
+  dependencies:
+    "@blueprintjs/core": "npm:^6.25.1"
+    "@blueprintjs/icons": "npm:^6.17.0"
+    "@blueprintjs/select": "npm:^6.4.8"
     classnames: "npm:^2.3.1"
     date-fns: "npm:^2.28.0"
     date-fns-tz: "npm:^2.0.0"
@@ -68,7 +95,7 @@ __metadata:
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10/1ad06af7e0da632a85cf2aa0281fc2b6631c72292cabb17ea7c9bd7da7164a63b03c0194566b6ce9be859b9993434f7a787960bb3c79ef33d6974e9d41d1a63c
+  checksum: 10/8bd8ccc71fa733414fc8fb67c5202c0456cecbdf74e87dee9e81fd39928ee0c1af6ca5c0477b615690f6c0e18243c6fb0ddcdd9bd0fc3938bc03df8a134ff64e
   languageName: node
   linkType: hard
 
@@ -90,12 +117,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@blueprintjs/select@npm:^6.4.7":
-  version: 6.4.7
-  resolution: "@blueprintjs/select@npm:6.4.7"
+"@blueprintjs/select@npm:^6.4.8":
+  version: 6.4.8
+  resolution: "@blueprintjs/select@npm:6.4.8"
   dependencies:
     "@blueprintjs/colors": "npm:^5.1.16"
-    "@blueprintjs/core": "npm:^6.25.0"
+    "@blueprintjs/core": "npm:^6.25.1"
     "@blueprintjs/icons": "npm:^6.17.0"
     classnames: "npm:^2.3.1"
     tslib: "npm:~2.6.2"
@@ -106,7 +133,7 @@ __metadata:
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10/03af319ea56d5e0b97bb1d96961fa456e8daa8834112eaf1f98cace8f4dc4e26a03425061f20c40c26a90e6a74525d6c98242539aad7170d93a649cdb6b8e1e3
+  checksum: 10/529e9cfbc241d36fa664cacfdb7bfab83e2d63fccb92b8b961c276b64dafd9fe0e153e3cc176e18ceb228b168742a719274d48571ca5bbd649d147688593e8c3
   languageName: node
   linkType: hard
 
