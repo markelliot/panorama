@@ -21,34 +21,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@blueprintjs/core@npm:^6.0.0":
-  version: 6.25.0
-  resolution: "@blueprintjs/core@npm:6.25.0"
-  dependencies:
-    "@blueprintjs/colors": "npm:^5.1.16"
-    "@blueprintjs/icons": "npm:^6.17.0"
-    "@floating-ui/react": "npm:^0.27.13"
-    "@popperjs/core": "npm:^2.11.8"
-    classnames: "npm:^2.3.1"
-    normalize.css: "npm:^8.0.1"
-    react-popper: "npm:^2.3.0"
-    react-transition-group: "npm:^4.4.5"
-    tslib: "npm:~2.6.2"
-  peerDependencies:
-    "@types/react": 18 || 19
-    react: 18 || 19
-    react-dom: 18 || 19
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  bin:
-    upgrade-blueprint-2.0.0-rename: scripts/upgrade-blueprint-2.0.0-rename.sh
-    upgrade-blueprint-3.0.0-rename: scripts/upgrade-blueprint-3.0.0-rename.sh
-  checksum: 10/14f0316d6c8c4d3bfc7bfb79fb55d66bb5e368a5c89631ce42d5f90f7f71692e71017316155bd5d17bce23410faf65c242be2a1614dab8d46f24c591ae5aa1ce
-  languageName: node
-  linkType: hard
-
-"@blueprintjs/core@npm:^6.25.1":
+"@blueprintjs/core@npm:^6.0.0, @blueprintjs/core@npm:^6.25.1":
   version: 6.25.1
   resolution: "@blueprintjs/core@npm:6.25.1"
   dependencies:
