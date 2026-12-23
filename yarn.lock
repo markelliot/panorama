@@ -6310,8 +6310,8 @@ __metadata:
   linkType: hard
 
 "sass@npm:^2.0.0":
-  version: 2.2.0
-  resolution: "sass@npm:2.2.0"
+  version: 2.3.0
+  resolution: "sass@npm:2.3.0"
   dependencies:
     "@parcel/watcher": "npm:^2.4.1"
     chokidar: "npm:^5.0.0"
@@ -6322,7 +6322,7 @@ __metadata:
       optional: true
   bin:
     sass: sass.js
-  checksum: 10/538012c1a47bc33c66ff95e039cd1cc4ed299c2a3fe251df6a5101c2466820ac651cf12ae34b83a28d79419d73c6be5450c6aa87bdec0198b1ea127b807b812a
+  checksum: 10/d8d120516704a3bcf76f561e842fa81a3d3bc75786c6ed9fcffd65235e42338f2c0defa9dd83e5f9f4d6697389f3d33b14e465719c2c379a401a725d28062761
   languageName: node
   linkType: hard
 
