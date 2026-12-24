@@ -724,9 +724,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@maplibre/maplibre-gl-style-spec@npm:^26.11.0":
-  version: 26.11.0
-  resolution: "@maplibre/maplibre-gl-style-spec@npm:26.11.0"
+"@maplibre/maplibre-gl-style-spec@npm:^27.6.0":
+  version: 27.7.0
+  resolution: "@maplibre/maplibre-gl-style-spec@npm:27.7.0"
   dependencies:
     "@mapbox/jsonlint-lines-primitives": "npm:^2.0.3"
     "@mapbox/unitbezier": "npm:^1.0.0"
@@ -738,27 +738,27 @@ __metadata:
     gl-style-format: dist/gl-style-format.mjs
     gl-style-migrate: dist/gl-style-migrate.mjs
     gl-style-validate: dist/gl-style-validate.mjs
-  checksum: 10/67eb8ec66ef8dc16d375d7f38e94761010fd5767c565143713acd12904ac90a862d61f88a64dca225f24f84cc6ac6c11707f6bf11884138a4b2cb01ff51c365a
+  checksum: 10/6f4c302ab7c19990570acc1a0517e148adc9420f106ccd212c396040f8c6c1049290b3262a40f73a5e1af29ef42a0f92e37d28d2d69c6720dfadb6d169d54e9f
   languageName: node
   linkType: hard
 
-"@maplibre/mlt@npm:^1.3.0":
-  version: 1.3.0
-  resolution: "@maplibre/mlt@npm:1.3.0"
+"@maplibre/mlt@npm:^1.6.0":
+  version: 1.6.1
+  resolution: "@maplibre/mlt@npm:1.6.1"
   dependencies:
     "@mapbox/point-geometry": "npm:^1.1.0"
-  checksum: 10/4c9226ebd5bda99267dfca202e6fda4ce272b30ee2c1e20ff41b9af2ef0757f408ac0b8491cf425c6709e9e0ac0c67e66db17819b0734190f5846dd9ae262c51
+  checksum: 10/6ffb5458b31da1ca01e6d9f23a66929c98b38a79ca12edbd23ff20d0758f032462a12d1288cd69ff1acc6e787be0a07149be9c079d901accbccb8caedc0b68d4
   languageName: node
   linkType: hard
 
-"@maplibre/vt-pbf@npm:^4.3.3":
-  version: 4.3.3
-  resolution: "@maplibre/vt-pbf@npm:4.3.3"
+"@maplibre/vt-pbf@npm:^4.3.5":
+  version: 4.3.5
+  resolution: "@maplibre/vt-pbf@npm:4.3.5"
   dependencies:
     "@mapbox/point-geometry": "npm:^1.1.0"
     "@types/geojson": "npm:^7946.0.16"
-    pbf: "npm:^5.1.2"
-  checksum: 10/0c6fccca72876f000d8c4757f52af6ee4b5d00b013ec405017399b3396041f3c3476662074ae36c1d63cd50d6359139bfc9e331468e8d9df16af80d41c21ef1e
+    pbf: "npm:^5.2.1"
+  checksum: 10/dc5bc5d2ee1a743b21b0a0559fd9447dca172cb43466b73924cc47798f16abfe4f0eb4efb7aa3464d8282c15ebfe9c49d29d52b6cd8ceaca1f2b95074918a002
   languageName: node
   linkType: hard
 
@@ -1080,13 +1080,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@plotly/d3-sankey@npm:0.12.3":
-  version: 0.12.3
-  resolution: "@plotly/d3-sankey@npm:0.12.3"
+"@plotly/d3-sankey@npm:0.12.4":
+  version: 0.12.4
+  resolution: "@plotly/d3-sankey@npm:0.12.4"
   dependencies:
     d3-array: "npm:1 - 2"
     d3-shape: "npm:^1.2.0"
-  checksum: 10/af9c52203383fad225195a9e9140af31f9ef8778576f016e01d0f673c39a5524824bd4a8379ab34be188cab4da5720224057786328f7fba02f6c6f05ec13f5d6
+  checksum: 10/3e73921697cc6f75fc8f21e1df372b3ad49925ee83a12401f047476361080009ca76b5f74c42550e99bd2c2799250423ef1080d7cfbeadbfc4c9dd1cfc274bc5
   languageName: node
   linkType: hard
 
@@ -1129,48 +1129,48 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@turf/area@npm:^7.4.0":
-  version: 7.4.0
-  resolution: "@turf/area@npm:7.4.0"
+"@turf/area@npm:^7.5.1":
+  version: 7.5.1
+  resolution: "@turf/area@npm:7.5.1"
   dependencies:
-    "@turf/helpers": "npm:7.4.0"
-    "@turf/meta": "npm:7.4.0"
+    "@turf/helpers": "npm:7.5.1"
+    "@turf/meta": "npm:7.5.1"
     "@types/geojson": "npm:^7946.0.10"
     tslib: "npm:^2.8.1"
-  checksum: 10/1db7ceada4da6916247f0867fd187b6f9545da4fd2ad1c696c4d309561c8a261b5f48a0f888b3e5d903381461df604ac473332b5040a19dd3e727eab2e8a515e
+  checksum: 10/57d29e3aca0fdc58675085317d4dfb4638af60a925d2fae28b85e73c2905fb97cd59171feb6371b64ca1168cf46069517835e11c7dfc1202538f1e643d9317df
   languageName: node
   linkType: hard
 
-"@turf/centroid@npm:^7.4.0":
-  version: 7.4.0
-  resolution: "@turf/centroid@npm:7.4.0"
+"@turf/centroid@npm:^7.5.1":
+  version: 7.5.1
+  resolution: "@turf/centroid@npm:7.5.1"
   dependencies:
-    "@turf/helpers": "npm:7.4.0"
-    "@turf/meta": "npm:7.4.0"
+    "@turf/helpers": "npm:7.5.1"
+    "@turf/meta": "npm:7.5.1"
     "@types/geojson": "npm:^7946.0.10"
     tslib: "npm:^2.8.1"
-  checksum: 10/d41a7ddd437969605a4dc2358438c815eeb6c1a3e0e04e4053349698c17195326e854fd8e39cb82b69e33d5ed15d9bfc99d25dde95163c49c4b13cf4886089b7
+  checksum: 10/53c26cc886222ca2e262f6e0be6bd6f5eb967869cdf2580b76ea9899db3f1641fadc65416d3fff00e80848550660970ebf5a7bcf8c4454db7208645306651497
   languageName: node
   linkType: hard
 
-"@turf/helpers@npm:7.4.0":
-  version: 7.4.0
-  resolution: "@turf/helpers@npm:7.4.0"
+"@turf/helpers@npm:7.5.1":
+  version: 7.5.1
+  resolution: "@turf/helpers@npm:7.5.1"
   dependencies:
     "@types/geojson": "npm:^7946.0.10"
     tslib: "npm:^2.8.1"
-  checksum: 10/3f4b222f96cae436c1d475127b7193d4b2f21c5f1c65525b112de3a97d10081dccba4a17b35e51d39c6923076981a4cb65e68d9feb4b7797d2d5183cf37634e6
+  checksum: 10/38c659dc68cb7267cac9a8fce159a105f34285d121606210ec87d479abb9f42c2598972507ce807cbc4c57f7baa74026d8b3477455a450070207241f210dbdf5
   languageName: node
   linkType: hard
 
-"@turf/meta@npm:7.4.0, @turf/meta@npm:^7.4.0":
-  version: 7.4.0
-  resolution: "@turf/meta@npm:7.4.0"
+"@turf/meta@npm:7.5.1, @turf/meta@npm:^7.5.1":
+  version: 7.5.1
+  resolution: "@turf/meta@npm:7.5.1"
   dependencies:
-    "@turf/helpers": "npm:7.4.0"
+    "@turf/helpers": "npm:7.5.1"
     "@types/geojson": "npm:^7946.0.10"
     tslib: "npm:^2.8.1"
-  checksum: 10/41236081fac0c6ebd197e5c8db62bfcef61a6576a24218973fff79e8829d90abd04c2332006ed9efeee0f15cf27acf6490f027a39a9ccb72e44e20d54a36d0d5
+  checksum: 10/af5248fbc17950408366e9ba48b2320e6ff1a17665f6000be100924dec19a7a03862f7976f25433d0253ce3a121c671a7f033738a9b8ea65dbb0d58b9d06a949
   languageName: node
   linkType: hard
 
@@ -3060,10 +3060,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"earcut@npm:^3.2.4":
-  version: 3.2.4
-  resolution: "earcut@npm:3.2.4"
-  checksum: 10/0936ebdebb71de20f44aa1f95d55f3ae0bbec72ef45ecb94da38deabdde3dc809fc335d93d9d6b7e1c2c221f08544ed607365520c4228d3f31925b0425ff6d07
+"earcut@npm:^3.2.5":
+  version: 3.3.0
+  resolution: "earcut@npm:3.3.0"
+  checksum: 10/1088ba3c6b8a8fcfd1ed38ec8f22df54a2f271556f295ed59eddd5777ea3d8abf61b58ec3f29ae78dd7eb59f91d48f14b8344887dda571650722b7370729bbef
   languageName: node
   linkType: hard
 
@@ -4738,30 +4738,29 @@ __metadata:
   languageName: node
   linkType: hard
 
-"maplibre-gl@npm:6.20.0":
-  version: 6.20.0
-  resolution: "maplibre-gl@npm:6.20.0"
+"maplibre-gl@npm:6.23.1":
+  version: 6.23.1
+  resolution: "maplibre-gl@npm:6.23.1"
   dependencies:
     "@mapbox/point-geometry": "npm:^1.1.0"
     "@mapbox/tiny-sdf": "npm:^2.3.0"
     "@mapbox/unitbezier": "npm:^1.0.0"
     "@mapbox/vector-tile": "npm:^3.0.0"
     "@maplibre/geojson-vt": "npm:^7.0.1"
-    "@maplibre/maplibre-gl-style-spec": "npm:^26.11.0"
-    "@maplibre/mlt": "npm:^1.3.0"
-    "@maplibre/vt-pbf": "npm:^4.3.3"
+    "@maplibre/maplibre-gl-style-spec": "npm:^27.6.0"
+    "@maplibre/mlt": "npm:^1.6.0"
+    "@maplibre/vt-pbf": "npm:^4.3.5"
     "@types/geojson": "npm:^7946.0.16"
     bidi-js: "npm:^1.1.0"
-    earcut: "npm:^3.2.4"
+    earcut: "npm:^3.2.5"
     gl-matrix: "npm:^3.4.4"
     kdbush: "npm:^4.1.0"
     murmurhash-js: "npm:^1.0.0"
-    pbf: "npm:^5.2.0"
+    pbf: "npm:^5.2.1"
     potpack: "npm:^2.1.0"
-    quickselect: "npm:^3.0.0"
     tinyqueue: "npm:^3.0.0"
     zustand: "npm:^5.1.0"
-  checksum: 10/58746131d29709944b82374840167728593bec364bf49f9ca91dae70316b1894711fadbd7cccd0f2a88c5941cabb0b2e92b49d9c256b5deaac93f11a86b4d423
+  checksum: 10/ddff0eca64f3dd496ad55f4c10d701d3ad27f03b097181a0b68c88ca29f5692e1228883af3a1e79555413d9dabb478630f42c140c4b1b572df3454611421c61e
   languageName: node
   linkType: hard
 
@@ -5554,7 +5553,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"pbf@npm:^5.0.0, pbf@npm:^5.1.2":
+"pbf@npm:^5.0.0":
   version: 5.1.2
   resolution: "pbf@npm:5.1.2"
   dependencies:
@@ -5565,7 +5564,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"pbf@npm:^5.2.0":
+"pbf@npm:^5.2.1":
   version: 5.2.1
   resolution: "pbf@npm:5.2.1"
   dependencies:
@@ -5612,17 +5611,17 @@ __metadata:
   linkType: hard
 
 "plotly.js@npm:^4.0.0":
-  version: 4.3.1
-  resolution: "plotly.js@npm:4.3.1"
+  version: 4.4.0
+  resolution: "plotly.js@npm:4.4.0"
   dependencies:
     "@plotly/d3": "npm:3.8.2"
-    "@plotly/d3-sankey": "npm:0.12.3"
+    "@plotly/d3-sankey": "npm:0.12.4"
     "@plotly/d3-sankey-circular": "npm:0.33.1"
     "@plotly/point-cluster": "npm:^3.1.9"
     "@plotly/regl": "npm:^2.1.2"
-    "@turf/area": "npm:^7.4.0"
-    "@turf/centroid": "npm:^7.4.0"
-    "@turf/meta": "npm:^7.4.0"
+    "@turf/area": "npm:^7.5.1"
+    "@turf/centroid": "npm:^7.5.1"
+    "@turf/meta": "npm:^7.5.1"
     "@types/d3": "npm:^3.5.53"
     base64-arraybuffer: "npm:^1.0.2"
     country-iso-search: "npm:^0.1.2"
@@ -5641,7 +5640,7 @@ __metadata:
     has-hover: "npm:^1.0.1"
     has-passive-events: "npm:^1.0.0"
     is-mobile: "npm:^5.0.0"
-    maplibre-gl: "npm:6.20.0"
+    maplibre-gl: "npm:6.23.1"
     mouse-event-offset: "npm:^3.0.2"
     native-promise-only: "npm:^0.8.1"
     parse-svg-path: "npm:^0.2.0"
@@ -5657,7 +5656,7 @@ __metadata:
     topojson-client: "npm:^3.1.0"
     webgl-context: "npm:^2.2.0"
     world-calendars: "npm:^1.0.4"
-  checksum: 10/d78d17ce63f640713ef3f95ee7d158aeecf3d4da4becf3a33ef9dd6a6e1c1e8882d93ed9e3315f3d2c1facf8673c57bd2d91e11740ff5088d19c3bf0f163567c
+  checksum: 10/e41757b57086b093fa6c872556b49071c2c7e27372b0114102299b696beecc15cc2af18e34604417224e532be1ac03183c1707156ab923f4f562002f3c4a5fc3
   languageName: node
   linkType: hard
 
