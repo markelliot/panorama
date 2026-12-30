@@ -4879,9 +4879,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimizer-webpack-plugin@npm:^5.16.1":
-  version: 5.16.2
-  resolution: "minimizer-webpack-plugin@npm:5.16.2"
+"minimizer-webpack-plugin@npm:^5.16.3":
+  version: 5.16.3
+  resolution: "minimizer-webpack-plugin@npm:5.16.3"
   dependencies:
     jest-worker: "npm:^27.4.5"
     schema-utils: "npm:^4.8.5"
@@ -4921,7 +4921,7 @@ __metadata:
       optional: true
     uglify-js:
       optional: true
-  checksum: 10/67ab40d6a47d237b8a3377a8b6c1b31b0cadf8f9a6e13b524182d6b83545ca6bd2840e1c9d62e1495c00b1bf9b67607f7662b61207462b3836ecbcbc7f1f2cd7
+  checksum: 10/477e66324e8f2fc17355c2f3c10171e658185d4099e5ca202e90fb10e531edc513392796169afce2d02253999dff92e3c760f3d2eca979a6f70514f047fd2d53
   languageName: node
   linkType: hard
 
@@ -6339,7 +6339,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"schema-utils@npm:^4.8.5, schema-utils@npm:^4.8.7":
+"schema-utils@npm:^4.8.5":
   version: 4.8.7
   resolution: "schema-utils@npm:4.8.7"
   dependencies:
@@ -6374,6 +6374,25 @@ __metadata:
   bin:
     schema-utils: bin/schema-utils.js
   checksum: 10/ce480f9bf9b34fa64da00e12fadc87d9b8680b5be3fcf8b9b5e78d76dafc07edc72ed6f907bbf88881c9c23cc0f6f5a674fa6ff836823d41535758c303f8fb23
+  languageName: node
+  linkType: hard
+
+"schema-utils@npm:^4.8.8":
+  version: 4.8.8
+  resolution: "schema-utils@npm:4.8.8"
+  dependencies:
+    "@types/json-schema": "npm:^7.0.15"
+    ajv: "npm:^8.20.0"
+    ajv-formats: "npm:^3.0.1"
+    ajv-keywords: "npm:^5.1.0"
+  peerDependencies:
+    webpack: ^5.0.0
+  peerDependenciesMeta:
+    webpack:
+      optional: true
+  bin:
+    schema-utils: bin/schema-utils.js
+  checksum: 10/0a80b40c0a291d89987759b7bb843633432fc5d1eba97d3a65aa8d83957e83bb23aff90f23be344f3f0b206a6b3f2009a772a29bccc44b7f4757cd7ac581b0bb
   languageName: node
   linkType: hard
 
@@ -7479,8 +7498,8 @@ __metadata:
   linkType: hard
 
 "webpack@npm:^5.94.0":
-  version: 5.114.4
-  resolution: "webpack@npm:5.114.4"
+  version: 5.114.5
+  resolution: "webpack@npm:5.114.5"
   dependencies:
     "@types/estree": "npm:^1.0.8"
     "@types/json-schema": "npm:^7.0.15"
@@ -7493,8 +7512,8 @@ __metadata:
     events: "npm:^3.2.0"
     graceful-fs: "npm:^4.2.11"
     mime-db: "npm:^1.54.0"
-    minimizer-webpack-plugin: "npm:^5.16.1"
-    schema-utils: "npm:^4.8.7"
+    minimizer-webpack-plugin: "npm:^5.16.3"
+    schema-utils: "npm:^4.8.8"
     tapable: "npm:^2.3.5"
     watchpack: "npm:^2.6.4"
     webpack-sources: "npm:^3.8.0"
@@ -7503,7 +7522,7 @@ __metadata:
       optional: true
   bin:
     webpack: bin/webpack.js
-  checksum: 10/6bda393f5d22f7479dd6c40137d13ce7e354e7f41fbc551e3ee872b6941e7ed0d75cbb58ed6fcdfaf53c86a7433839a42c96fedc1d376fa244481ddba7fb84b0
+  checksum: 10/90c978291ba5d7dcee69822b318c690e5acc51c1e101a779e7cbde262ecea3e306cf29615e0cde41707bb946959b82bd0aefc97b58c56fb2361b50f1756f9351
   languageName: node
   linkType: hard
 
