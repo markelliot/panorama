@@ -7415,9 +7415,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"webpack-dev-middleware@npm:^8.8.0":
-  version: 8.8.0
-  resolution: "webpack-dev-middleware@npm:8.8.0"
+"webpack-dev-middleware@npm:^8.10.0":
+  version: 8.10.0
+  resolution: "webpack-dev-middleware@npm:8.10.0"
   dependencies:
     memfs: "npm:^4.68.2"
     mime-db: "npm:^1.54.0"
@@ -7431,13 +7431,13 @@ __metadata:
   peerDependenciesMeta:
     webpack:
       optional: true
-  checksum: 10/62342fa2b6f894a85f58f29912461314c788dbf034d45402a3ab43598dca70a5851785950715484eb419a0758a883de3b5fb04d543de24280569c90b0f407d7a
+  checksum: 10/2d665d9bb8c497f7bc3cb26cfc4ee49f284796332306f6478527f4e2640f8b29954b679ef704b1bc5c54ef6974b24cc70e7a1b49919dd170f0948bbb0fee849e
   languageName: node
   linkType: hard
 
 "webpack-dev-server@npm:^6.0.0":
-  version: 6.4.1
-  resolution: "webpack-dev-server@npm:6.4.1"
+  version: 6.5.0
+  resolution: "webpack-dev-server@npm:6.5.0"
   dependencies:
     "@types/connect-history-api-fallback": "npm:^1.5.4"
     "@types/express": "npm:^5.0.6"
@@ -7457,7 +7457,7 @@ __metadata:
     schema-utils: "npm:^4.8.6"
     serve-index: "npm:^1.9.2"
     watchpack: "npm:^2.8.0"
-    webpack-dev-middleware: "npm:^8.8.0"
+    webpack-dev-middleware: "npm:^8.10.0"
     ws: "npm:^8.23.1"
   peerDependencies:
     webpack: ^5.101.0
@@ -7468,7 +7468,7 @@ __metadata:
       optional: true
   bin:
     webpack-dev-server: bin/webpack-dev-server.js
-  checksum: 10/0471445bb06631e28a41f66b8b880f7a73977cba407391d4eca956f4ccdd74fbb673ebfff0c765ff85d20b73d394303aa2432dacef69ad1056c5dd32ae787204
+  checksum: 10/c8823ede86d288bc0f87b97c2026c2306362b070ee7f9f85a02b21c25f3b09e4054695a8b2d6aa51307b61dea2e62a4c7d62030c8ea115b325506102effb0019
   languageName: node
   linkType: hard
 
